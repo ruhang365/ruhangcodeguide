@@ -5,7 +5,6 @@ const friendLinks = [
   { label: "入行助理", href: "https://rhzl.ruhang365.cn" },
   { label: "扫码助手", href: "https://smzdy.ruhang365.cn" },
   { label: "入行订阅", href: "https://sub.ruhang365.cn" },
-  { label: "广告 PC", href: "https://adpc.ruhang365.cn" },
   { label: "AI 技能库", href: "https://botskills.ruhang365.cn" },
 ]
 

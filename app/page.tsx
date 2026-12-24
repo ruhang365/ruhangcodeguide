@@ -286,7 +286,6 @@ const sisterSites = [
   { name: "入行助理", url: "https://rhzl.ruhang365.cn" },
   { name: "扫码助手", url: "https://smzdy.ruhang365.cn" },
   { name: "订阅管理", url: "https://sub.ruhang365.cn" },
-  { name: "广告查询", url: "https://adpc.ruhang365.cn" },
   { name: "AI 技能库", url: "https://botskills.ruhang365.cn" },
 ]
 
